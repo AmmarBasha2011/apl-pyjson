@@ -1,0 +1,20 @@
+{
+  "name": "pyjson",
+  "package": "pyjson",
+  "version": "1.0.0",
+  "title": "مكتبة pyjson — مكتبة pyjson للغة APL للغة APL",
+  "description": "مكتبة pyjson للغة APL. كلمات عربية للغة APL تلف حزمة pyjson.",
+  "entry": "pyjson_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyjson"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyjson"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyjson"
+}
