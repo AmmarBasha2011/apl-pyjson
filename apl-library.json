@@ -3,7 +3,7 @@
  "package": "pyjson",
  "version": "1.0.0",
  "title": "مكتبة pyjson للغة APL",
- "description": "مكتبة pyjson للغة APL. كلمات عربية للغة APL تلف حزمة pyjson.",
+ "description": "مقارنة ملفات JSON وإيجاد الفروق بأسماء عربية: القواميس والقوائم.",
  "entry": "pyjson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
